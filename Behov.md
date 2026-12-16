@@ -1,1 +1,5 @@
-Här ska vi fylla i kundens behov.
+Personalen på Hårresande AB behöver kunna registrera kunder och hitta deras kontaktuppgifter när de bokar en tid. Vi utgår från att telefonnummer kan hjälpa personalen att skilja mellan kunder som har samma namn.
+
+Personalen behöver kunna boka en kund hos en ledig frisör. Varje behandling, till exempel klippning eller färgning, behöver ha ett pris och en längd. Systemet använder längden för att kontrollera att frisören är ledig under hela behandlingen. Om två bokningar överlappar hos samma frisör ska den nya bokningen stoppas.
+
+Britt-Marie behöver kunna se dagens bokningar med kund, frisör och behandling. Personalen behöver också kunna markera en bokning som betald och ange kort eller Swish som betalningssätt. I övningsappen simuleras betalningen genom att appen sparar betalningssätt och status.
