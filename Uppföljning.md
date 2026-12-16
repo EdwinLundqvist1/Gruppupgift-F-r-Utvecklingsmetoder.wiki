@@ -1,3 +1,22 @@
+## Viktiga beslut
+
+**2026-12-16 – Kunder (issue 1)**
+- Kunder sparas i webbläsarens localStorage, eftersom uppgiften inte
+  tillåter externa databaser och det räcker för demon.
+- Telefonnumret måste vara unikt och visas alltid i kundlistan, så att
+  kunder med samma namn (t.ex. tre Anna Andersson) går att skilja åt.
+- Bara svenska telefonnummer godkänns (0… eller +46…), eftersom
+  salongen bara har kunder i Sverige.
+- E-post är obligatoriskt. Med bara telefonnummer är det svårt för
+  frisören att veta vilken av kunderna med samma namn det gäller, och
+  e-posten kan dessutom användas till marknadsföring.
+- Issue 1 pushades direkt till main utan pull request. Vi bestämde att
+  ingen kod pushas innan den har granskats, och att vi i fortsättningen
+  arbetar i egna grenar med pull requests.
+- Vi prioriterar enkel, lättläst kod framför optimerad kod.
+
+
+
 ## 16 december 2026 – Bokningsfunktion (Issue #2)
 
 ### Genomfört arbete
