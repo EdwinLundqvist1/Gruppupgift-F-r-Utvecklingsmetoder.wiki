@@ -17,38 +17,31 @@
 
 
 
-## 16 december 2026 – Bokningsfunktion (Issue #2)
+**2026-12-16 – Bokningar (issue 2)**
+- Bokningar sparas i webbläsarens localStorage, precis som kunderna,
+  så att bokningarna finns kvar efter omstart.
+- Vi lade till fem minuters buffert efter varje behandling för att
+  minska risken för tidsoptimism och förseningar.
+- Vid testning insåg vi att en dropdown-lista blir svår att använda
+  när kundregistret växer. Vi ersatte därför listan med ett sökfält
+  där frisören kan söka på namn eller telefonnummer.
+- Vi återanvände sökfunktionen från issue 1 för att undvika
+  duplicerad kod.
+- Bokningar kopplas till kundens unika id, så att rätt kund
+  fortfarande är kopplad till bokningen även om kunden byter namn.
+- Vi delade upp komponenterna i separata mappar för kunder och
+  bokningar för att göra koden lättare att läsa och underhålla.
+- Även issue 2 pushades direkt till main. Från och med issue 3
+  arbetar vi i egna grenar med pull requests.
 
-### Genomfört arbete
-Vi har implementerat en bokningsfunktion där personalen kan
-välja kund, frisör, behandling, datum och starttid. Bokningarna
-visas i en dagskalender och sparas i localStorage.
-
-### Beslut och motivering
-- Vi lade till fem minuters buffert efter varje behandling
-  för att minska risken för tidsoptimism.
-- Vi ersatte en dropdown-lista med ett sökfält eftersom
-  kundvalet annars skulle bli svårt att hantera vid ett
-  större kundregister.
-- Vi återanvände sökfunktionen från issue #1 för att
-  undvika duplicerad kod.
-- Vi strukturerade om komponenterna i separata mappar
-  för kunder och bokningar för att göra koden lättare
-  att förstå och underhålla.
-
-### Testning och förbättringar
-Vi testade bokning, avbokning, tidsberäkning och lagring
-efter omstart. Kundsökningen testades även med 1 000
-fiktiva kunder.
-
-### Arbetssätt
-Issue #2 genomfördes direkt på main. Vi har beslutat att
-från och med issue #3 använda pull requests för att
-möjliggöra kodgranskning innan ändringar förs in i main.
-
-### Användning av AI
-Vi använde AI som stöd vid programmering, felsökning,
-testning och diskussioner kring kodstruktur. Vi prioriterade
-läsbar och lättförståelig kod.
-
-[Issue #2](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/issues/2)
+**2026-12-16 – GitHub Actions och arbetsflöde**
+- Vi införde GitHub Actions för att automatiskt kontrollera
+  kodkvaliteten och att projektet går att bygga vid varje pull request.
+- Vi skapade en Staging-gren för att samla och testa ändringar
+  innan de förs över till main.
+- Vi skyddade både Staging och main så att ändringar måste gå
+  genom en pull request och en godkänd pipeline.
+- För att merga till main krävs dessutom att minst en annan
+  gruppmedlem har granskat och godkänt koden.
+- Syftet är att upptäcka fel tidigt och minska risken för att
+  felaktig kod påverkar resten av gruppens arbete.
