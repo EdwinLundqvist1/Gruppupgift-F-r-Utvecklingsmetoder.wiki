@@ -48,15 +48,6 @@
 - Syftet är att upptäcka fel tidigt och minska risken för att
   felaktig kod påverkar resten av gruppens arbete.
 
-**2026-12-17 – Höjda WIP-gränser**
-- När resten av gruppen började ta egna kort arbetade fler personer
-  samtidigt. De gamla gränserna (In progress 2, In review 1) passade
-  när vi mobbprogrammerade och bara två av oss kodade.
-- Vi höjde gränserna till In progress 3 och In review 2, så att alla
-  kan ha ett kort var utan att flödet stoppas.
-- Vi gick också från mobbprogrammering till att var och en arbetar
-  i en egen feature-gren.
-
 **2026-12-17 – Dubbelbokningar (issue 3)**
 - En bokning stoppas om den överlappar en annan bokning hos samma
   frisör samma dag. Bufferten på fem minuter räknas med, och en
@@ -74,6 +65,16 @@
 - Dev-servern låstes till samma port, eftersom kunddatan i
   localStorage annars hamnade på en annan adress och såg ut att
   försvinna.
+
+**2026-12-17 – Höjda WIP-gränser**
+- När resten av gruppen började ta egna kort arbetade fler personer
+  samtidigt. De gamla gränserna (In progress 2, In review 1) passade
+  när vi mobbprogrammerade och bara två av oss kodade.
+- Vi höjde gränserna till In progress 3 och In review 2, så att alla
+  kan ha ett kort var utan att flödet stoppas.
+- Vi gick också från mobbprogrammering till att var och en arbetar
+  i en egen feature-gren.
+
 
 **2026-12-17 – Behandlingar och priser (issue 4)**
 - Vi lade till priser och behandlingstider för salongens fem
