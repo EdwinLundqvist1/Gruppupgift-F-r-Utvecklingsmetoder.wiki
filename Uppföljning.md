@@ -34,6 +34,24 @@
 - Även issue 2 pushades direkt till main. Från och med issue 3
   arbetar vi i egna grenar med pull requests.
 
+**2026-12-17 – Dubbelbokningar (issue 3)**
+- En bokning stoppas om den överlappar en annan bokning hos samma
+  frisör samma dag. Bufferten på fem minuter räknas med, och en
+  bokning som börjar exakt när en annan slutar är tillåten.
+- Vi införde automatiska tester (Vitest) för reglerna kring
+  dubbelbokning och kundvalidering. Testerna körs i GitHub Actions
+  vid varje pull request mot Staging, och en PR kan inte mergas om
+  något test misslyckas.
+- Issue 3 var första storyn som gick via en egen gren och en pull
+  request mot Staging.
+- När vi testade appen upptäckte vi att telefonnummer var svårlästa
+  och att två kunder kunde ha samma e-post. Vi tog med det som
+  förbättringar i samma PR i stället för att öppna issue 1 igen:
+  mobilnummer sparas nu som 070-123 45 67 och e-post måste vara unik.
+- Dev-servern låstes till samma port, eftersom kunddatan i
+  localStorage annars hamnade på en annan adress och såg ut att
+  försvinna.
+
 **2026-12-16 – GitHub Actions och arbetsflöde**
 - Vi införde GitHub Actions för att automatiskt kontrollera
   kodkvaliteten och att projektet går att bygga vid varje pull request.
