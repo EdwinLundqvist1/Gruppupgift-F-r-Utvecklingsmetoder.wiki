@@ -92,6 +92,21 @@
 - Arbetet genomfördes i en egen feature-gren och skickades
   till Staging genom pull request #14. Pipelinen godkändes.
 
+**2026-12-17 – Betalningar (issue 5)**
+- En bokning kan markeras som betald med kort eller Swish. Betalsätt,
+  belopp och tidpunkt sparas på bokningen.
+- Beloppet sparas när bokningen betalas. Om priset på en behandling
+  ändras senare står det belopp som kunden faktiskt betalade kvar.
+- Vi lade till en lista över alla obetalda bokningar, oavsett datum,
+  så att salongen ser vilka betalningar som saknas.
+- Issue 5 var beroende av priserna från issue 4. Vi byggde klart
+  betalningen och lät pull requesten ligga som utkast (draft) tills
+  issue 4 var mergad, i stället för att gissa hur priserna skulle se ut.
+- När issue 4 var klar mergade vi in Staging i vår gren och lade till
+  ett test som kontrollerar att rätt belopp sparas.
+- Issue 3, 4 och 5 testades tillsammans på Staging och släpptes sedan
+  till main i en gemensam pull request med granskning.
+
 ## Avstämning 2026-12-17
 
 **Närvarande:** Edwin Lundqvist Hamid Hamzic
