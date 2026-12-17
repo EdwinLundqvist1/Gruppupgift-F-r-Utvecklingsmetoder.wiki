@@ -34,6 +34,29 @@
 - Även issue 2 pushades direkt till main. Från och med issue 3
   arbetar vi i egna grenar med pull requests.
 
+
+
+**2026-12-16 – GitHub Actions och arbetsflöde**
+- Vi införde GitHub Actions för att automatiskt kontrollera
+  kodkvaliteten och att projektet går att bygga vid varje pull request.
+- Vi skapade en Staging-gren för att samla och testa ändringar
+  innan de förs över till main.
+- Vi skyddade både Staging och main så att ändringar måste gå
+  genom en pull request och en godkänd pipeline.
+- För att merga till main krävs dessutom att minst en annan
+  gruppmedlem har granskat och godkänt koden.
+- Syftet är att upptäcka fel tidigt och minska risken för att
+  felaktig kod påverkar resten av gruppens arbete.
+
+**2026-12-17 – Höjda WIP-gränser**
+- När resten av gruppen började ta egna kort arbetade fler personer
+  samtidigt. De gamla gränserna (In progress 2, In review 1) passade
+  när vi mobbprogrammerade och bara två av oss kodade.
+- Vi höjde gränserna till In progress 3 och In review 2, så att alla
+  kan ha ett kort var utan att flödet stoppas.
+- Vi gick också från mobbprogrammering till att var och en arbetar
+  i en egen feature-gren.
+
 **2026-12-17 – Dubbelbokningar (issue 3)**
 - En bokning stoppas om den överlappar en annan bokning hos samma
   frisör samma dag. Bufferten på fem minuter räknas med, och en
@@ -52,20 +75,4 @@
   localStorage annars hamnade på en annan adress och såg ut att
   försvinna.
 
-17 december: Höjda WIP-gränser. När resten av gruppen började ta kort 
-arbetade fler personer samtidigt, och de gamla gränserna (Pågår 2, Granskning 1) 
-passade när bara två av oss kodade. Vi höjde gränserna till Pågår 3 och Granskning 2 
-så att alla kan ha ett kort var utan att flödet stoppas.
-
-**2026-12-16 – GitHub Actions och arbetsflöde**
-- Vi införde GitHub Actions för att automatiskt kontrollera
-  kodkvaliteten och att projektet går att bygga vid varje pull request.
-- Vi skapade en Staging-gren för att samla och testa ändringar
-  innan de förs över till main.
-- Vi skyddade både Staging och main så att ändringar måste gå
-  genom en pull request och en godkänd pipeline.
-- För att merga till main krävs dessutom att minst en annan
-  gruppmedlem har granskat och godkänt koden.
-- Syftet är att upptäcka fel tidigt och minska risken för att
-  felaktig kod påverkar resten av gruppens arbete.
 
