@@ -32,19 +32,19 @@ Här ligger prioriterade uppgifter som är redo att påbörjas.
 Varje user story ska ha en tydlig beskrivning, acceptance
 criteria och tillhörande tasks.
 
-### In progress (WIP-limit: 2)
+### In progress (WIP-limit: 3)
 
 Här ligger uppgifter som vi arbetar aktivt med.
-Vi får ha maximalt två uppgifter pågående samtidigt.
+Vi får ha maximalt tre uppgifter pågående samtidigt.
 Se till att alla checkboxes är ikryssade innan kortet flyttas
 till In review.
 
-### In review (WIP-limit: 1)
+### In review (WIP-limit: 2)
 
 Här ligger uppgifter som är färdigutvecklade och väntar på
 granskning genom en pull request. En annan gruppmedlem
 granskar koden och kontrollerar att kraven är uppfyllda.
-Endast en uppgift får ligga här åt gången.
+Högst två uppgifter får ligga här samtidigt.
 
 ### Done
 
