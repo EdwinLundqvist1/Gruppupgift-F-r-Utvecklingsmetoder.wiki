@@ -144,7 +144,7 @@ hjälpte till med #4. Det som påbörjats blev klart först.
 **Åtgärder:**
 
 | Åtgärd | Ansvarig | Så ser vi om den hjälpte | Uppföljning |
-|---|---|---|---|---|
+|---|---|---|---|
 | Alla tar ett eget kort och sätter sitt namn på det. | Alla | Alla har en pull request före slutdemon. | Början av varje arbetspass |
 | Pull requests granskas samma dag. | Alla | Ingen pull request väntar över natten. | Slutet av varje arbetspass |
 
