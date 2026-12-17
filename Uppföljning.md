@@ -92,3 +92,26 @@
 - Arbetet genomfördes i en egen feature-gren och skickades
   till Staging genom pull request #14. Pipelinen godkändes.
 
+## Avstämning 2026-12-17
+
+**Närvarande:** Edwin Lundqvist Hamid Hamzic
+
+**Uppföljning av risker**
+- *För få personer kan delta i ett arbetspass* inträffade. Alla kunde
+  inte vara på plats, så vi som var där arbetade tillsammans och höll
+  kontakten med resten av gruppen via Teams.
+- *Kod som AI föreslår blir svår att förstå* inträffade. AI gav ibland
+  för komplicerad kod, så vi införde en regel om att AI bara får skriva
+  enkel och lättläst kod.
+- Ny risk: vårt arbetsflöde försämrades när vi pushade direkt till main
+  utan pull request. Vi införde därför en Staging-gren, pull requests
+  och skyddade grenar.
+- Vi testade mobbprogrammering fast det fungerade inte och kändes som 
+  att det blev mer par programmering eftersom vi endast var två personer.
+
+**Förbättring från retron**
+- Fler i gruppen tar egna kort och arbetar i egna feature-grenar, så
+  att arbetet inte hänger på de som är på plats.
+
+**Ändringar**
+- WIP-gränserna höjdes till In progress 3 och In review 2.
