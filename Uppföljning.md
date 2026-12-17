@@ -52,6 +52,11 @@
   localStorage annars hamnade på en annan adress och såg ut att
   försvinna.
 
+17 december: Höjda WIP-gränser. När resten av gruppen började ta kort 
+arbetade fler personer samtidigt, och de gamla gränserna (Pågår 2, Granskning 1) 
+passade när bara två av oss kodade. Vi höjde gränserna till Pågår 3 och Granskning 2 
+så att alla kan ha ett kort var utan att flödet stoppas.
+
 **2026-12-16 – GitHub Actions och arbetsflöde**
 - Vi införde GitHub Actions för att automatiskt kontrollera
   kodkvaliteten och att projektet går att bygga vid varje pull request.
@@ -63,3 +68,4 @@
   gruppmedlem har granskat och godkänt koden.
 - Syftet är att upptäcka fel tidigt och minska risken för att
   felaktig kod påverkar resten av gruppens arbete.
+
