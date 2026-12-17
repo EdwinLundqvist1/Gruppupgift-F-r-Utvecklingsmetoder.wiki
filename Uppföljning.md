@@ -111,14 +111,19 @@
 
 **Närvarande:** Edwin Lundqvist Hamid Hamzic
 
-**Uppföljning av risker**
-- *För få personer kan delta i ett arbetspass* inträffade. Alla kunde
+Få personer röster: 1
+AI kod röster: 2
+Arbetsflöde röster: 2
+Mobbprogrammering röster: 1
+
+**Uppföljning av ämnen**
+- *För få personer deltar i ett arbetspass* Alla kunde
   inte vara på plats, så vi som var där arbetade tillsammans och höll
-  kontakten med resten av gruppen via Teams.
-- *Kod som AI föreslår blir svår att förstå* inträffade. AI gav ibland
+  kontakten med resten av gruppen via Teams. 
+- *Kod som AI föreslår blir svår att förstå* AI gav ibland
   för komplicerad kod, så vi införde en regel om att AI bara får skriva
   enkel och lättläst kod.
-- Ny risk: vårt arbetsflöde försämrades när vi pushade direkt till main
+- vårt arbetsflöde försämrades när vi pushade direkt till main
   utan pull request. Vi införde därför en Staging-gren, pull requests
   och skyddade grenar.
 - Vi testade mobbprogrammering fast det fungerade inte och kändes som 
@@ -129,4 +134,4 @@
   att arbetet inte hänger på de som är på plats.
 
 **Ändringar**
-- WIP-gränserna höjdes till In progress 3 och In review 2.
+- WIP-gränserna höjdes till In progress 3 och In review 2 eftersom vi är fler personer.
