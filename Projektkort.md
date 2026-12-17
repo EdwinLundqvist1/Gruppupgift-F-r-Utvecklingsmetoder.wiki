@@ -69,6 +69,10 @@ flera uppgifter blir liggande i väntan på granskning.
 Vid avstämningen kommer vi att utvärdera om våra WIP-gränser
 fungerar och justera dem vid behov.
 
+Vid avstämningen den 17 december höjde vi gränserna till tre i
+In progress och två i In review, eftersom fler gruppmedlemmar
+började arbeta med egna kort samtidigt. Se Uppföljning.
+
 ### Gemensamma arbetsregler
 
 - Vi arbetar enligt pull-principen och hämtar nästa uppgift
