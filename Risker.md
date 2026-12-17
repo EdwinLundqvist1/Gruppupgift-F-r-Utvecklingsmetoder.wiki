@@ -1,7 +1,8 @@
-| Risk | Sannolikhet | Påverkan | Förebyggande åtgärd |
-| --- | --- | --- | --- |
-| Vi börjar bygga för många funktioner samtidigt. | Medel | De viktigaste funktionerna kan vara ofärdiga till demon. | Bestäm vilka funktioner som ska ingå i den första versionen och gör dem klara först. |
-| För få personer kan delta i ett arbetspass. | Medel | Arbetet går långsammare och nästa person kan få svårt att ta över. | Skriv på GitHub-kortet vad som är gjort och vad nästa steg är. |
-| Gruppen tolkar ett krav olika eller behöver ändra det. | Medel | Vi kan behöva göra om något vi redan har byggt. | Enas om ett testbart exempel på hur funktionen ska fungera innan vi kodar. |
-| Kod som AI föreslår blir svår att förstå. | Medel | Det tar längre tid att hitta fel eller ändra koden. | Läs och testa koden tillsammans innan vi lägger in den i huvudgrenen. |
-| Vi upptäcker ett dubbelbokningsfel sent. | Medel | Bokningen kan vara trasig när vi ska visa appen. | Testa tidigt att en ledig tid går att boka och att en upptagen tid stoppas. |
+| Risk | Sannolikhet | Påverkan | Förebyggande åtgärd | Uppföljning |
+| --- | --- | --- | --- | --- |
+| Vi börjar bygga för många funktioner samtidigt. | Medel | De viktigaste funktionerna kan vara ofärdiga till demon. | Bestäm vilka funktioner som ska ingå i den första versionen och gör dem klara först. | Inträffade inte. WIP-gränserna gjorde att vi gjorde klart en issue i taget i värdeordning. |
+| För få personer kan delta i ett arbetspass. | Medel | Arbetet går långsammare och nästa person kan få svårt att ta över. | Skriv på GitHub-kortet vad som är gjort och vad nästa steg är. | Inträffade. De som var på plats arbetade tillsammans och höll kontakten med resten via Teams. Efter avstämningen tar fler egna kort. |
+| Gruppen tolkar ett krav olika eller behöver ändra det. | Medel | Vi kan behöva göra om något vi redan har byggt. | Enas om ett testbart exempel på hur funktionen ska fungera innan vi kodar. | Inträffade delvis. Brister i kundregistret upptäcktes efter issue 1 och rättades i issue 3. |
+| Kod som AI föreslår blir svår att förstå. | Medel | Det tar längre tid att hitta fel eller ändra koden. | Läs och testa koden tillsammans innan vi lägger in den i huvudgrenen. | Inträffade. Vi införde en regel om att AI bara får skriva enkel och lättläst kod, och vi granskar all kod innan den pushas. |
+| Vi upptäcker ett dubbelbokningsfel sent. | Medel | Bokningen kan vara trasig när vi ska visa appen. | Testa tidigt att en ledig tid går att boka och att en upptagen tid stoppas. | Inträffade inte. Automatiska tester körs vid varje pull request. |
+| Kod pushas till main utan granskning. | Hög | Fel kan nå main och påverka resten av gruppen. | Arbeta i feature-grenar med pull requests mot Staging, och kräv granskning till main. | Ny risk som inträffade med issue 1 och 2. Åtgärdad med Staging-gren och rulesets. |
