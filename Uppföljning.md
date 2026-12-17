@@ -108,61 +108,25 @@
 - Issue 3, 4 och 5 testades tillsammans på Staging och släpptes sedan
   till main i en gemensam pull request med granskning.
 
-### Halvtidsretro: Lean Coffee - 2026-12-17
+## Avstämning 2026-12-17
 
-**Närvarande:** Edwin Lundqvist Hamid Hamzic
+**Närvarande:** Edwin Lundqvist, Hamid Hamzic
 
-Få personer röster: 1
-AI kod röster: 2
-Arbetsflöde röster: 2
-Mobbprogrammering röster: 1
+### Retro (Lean Coffee)
+Vi höll retron med Lean Coffee. Vi skrev ämnen, röstade och
+diskuterade dem i tidsrutor, i ordning efter antal röster.
 
-**Metodvalet**
+| Ämne | Röster | Slutsats |
+| --- | --- | --- |
+| Kod från AI blir svår att förstå | 2 | AI gav ibland för komplicerad kod. Vi införde en regel om att AI bara får skriva enkel och lättläst kod. |
+| Arbetsflödet | 2 | Arbetsflödet försämrades när vi pushade direkt till main utan pull request. Vi införde en Staging-gren, pull requests och skyddade grenar. |
+| För få personer deltar i arbetspassen | 1 | Alla kunde inte vara på plats, så vi som var där arbetade tillsammans och höll kontakten med resten av gruppen via Teams. |
+| Mobbprogrammering | 1 | Mobbprogrammering fungerade inte som tänkt. Eftersom vi bara var två blev det mer parprogrammering. |
 
-Vi valde Kanban eftersom det ger oss en tydlig överblick över
-projektets uppgifter och gör det enkelt att prioritera arbetet.
+### Förbättring från retron
+- Fler i gruppen tar egna kort och arbetar i egna feature-grenar, så
+  att arbetet inte hänger på de som är på plats.
 
-Det tog tid att konfigurera GitHub, projektkort och arbetsregler,
-men vi upplever att det har gett oss bättre struktur och samarbete.
-
-Vi fortsätter med Kanban och har anpassat våra WIP-gränser
-efter gruppens behov.
-
-**Exempel till sidan Reflektion**
-
-Eftersom hela gruppen inte kunde vara på plats blev vår
-mobbprogrammering i praktiken mer lik parprogrammering.
-Vi upplevde att vi ibland väntade på varandra och valde därför
-att fördela arbetet genom egna projektkort och feature-grenar.
-
-Vi märkte även att AI ibland genererade för avancerad kod,
-vilket ledde till extra arbete. Därför införde vi en regel
-om att prioritera enkel, lättläst kod som alla kan förstå.
-
-**Riskerna**
-
-- **Begränsad närvaro:** Vi höll kontakten via Teams och
-  anpassade arbetsfördelningen.
-- **Svårförståelig AI-kod:** Vi införde gemensamma regler
-  för enkel och läsbar kod.
-- **Kod utan granskning:** Vi införde Staging, pull requests,
-  skyddade grenar och GitHub Actions.
-- **Beroenden mellan uppgifter:** Issue #5 var beroende av
-  issue #4, vilket skapade en mindre flaskhals. Vi behöver
-  identifiera beroenden tidigare i planeringen.
-
-| Ämne | Röster | Vad tar vi med oss? |
-|---|---|---|
-| Metodvalet | Obligatoriskt | Vi behåller Kanban och anpassar våra WIP-gränser. |
-| Riskerna | Obligatoriskt | Vi följer upp riskerna löpande. |
-| Arbetsfördelning | [Fyll i] | Vi arbetar med egna projektkort och feature-grenar. |
-| Användning av AI | [Fyll i] | Vi prioriterar enkel och begriplig kod. |
-| Kodgranskning | [Fyll i] | Vi använder pull requests och automatiska kontroller. |
-
-### Åtgärder
-
-| Åtgärd | Ansvarig | Så ser vi om den hjälpte | Snabb uppföljning | Issue |
-|---|---|---|---|---|
-| Använda GitHub Actions och pull requests. | Hamid och Edwin | Alla kontroller godkänns före merge. | Vid varje pull request. | # |
-| Säkerställa att AI-genererad kod är lättläst. | Hamid och Edwin | Vi kan förklara koden för varandra. | Vid varje kodgranskning. | # |
-| Fördela arbetet genom egna projektkort. | Hamid och Edwin | Minskade väntetider och bättre arbetsfördelning. | Vid daglig avstämning. | # |
+### Ändringar
+- WIP-gränserna höjdes till In progress 3 och In review 2, eftersom
+  fler personer arbetar samtidigt.
