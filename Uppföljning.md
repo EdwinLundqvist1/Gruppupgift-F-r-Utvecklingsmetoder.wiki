@@ -75,4 +75,20 @@
   localStorage annars hamnade på en annan adress och såg ut att
   försvinna.
 
+**2026-12-17 – Behandlingar och priser (issue 4)**
+- Vi lade till priser och behandlingstider för salongens fem
+  behandlingar. Salongsägaren kan själv ändra dessa vid behov.
+- Behandlingarna sparas i localStorage så att ändringarna finns
+  kvar efter omstart.
+- Vi valde att endast tillåta positiva heltal för priser och
+  behandlingstider för att förhindra felaktiga värden.
+- Bokningens sluttid beräknas utifrån den aktuella
+  behandlingstiden inklusive fem minuters buffert.
+- Vi använder en gemensam behandlingslista för bokningar och
+  betalningar (issue 5) för att undvika att olika delar av
+  systemet använder olika priser.
+- Vi lade till fyra automatiska tester för behandlingar.
+  Samtliga 18 tester godkändes.
+- Arbetet genomfördes i en egen feature-gren och skickades
+  till Staging genom pull request #14. Pipelinen godkändes.
 
