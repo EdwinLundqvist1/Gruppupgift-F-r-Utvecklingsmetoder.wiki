@@ -108,6 +108,13 @@
 - Issue 3, 4 och 5 testades tillsammans på Staging och släpptes sedan
   till main i en gemensam pull request med granskning.
 
+**2026-12-17 – Dagens intäkter (issue 8)**
+
+- Vi lade till dagens intäkter på bokningssidan och återanvände datumväljaren så att salongsägaren kan se intäkter för andra dagar.
+- Vi räknar varje betalning på dagen då den registrerades och använder beloppet som sparades vid betalningen. Obetalda bokningar räknas inte med.
+- Vid manuell testning visades 0 kr före betalning, 450 kr efter betalning och 0 kr när vi bytte till ett datum utan betalningar.
+
+
 ## Avstämningen 2026-12-17
 
 **Med:** Edwin Lundqvist, Hamid Hamzic
