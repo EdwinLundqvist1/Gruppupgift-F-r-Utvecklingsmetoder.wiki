@@ -142,7 +142,8 @@
   innan den återanvänds. Det minskar risken att bokningen kopplas till
   fel kund och undviker dubbletter när uppgifterna stämmer.
   Bekräftelsen visar bokningsdetaljer utan kontaktuppgifter.
-- Ändringen mergades till Staging den 20 december i [pull request #23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23), med automatiska tester för lediga tider och kundmatchning.
+- Vi lade till automatiska tester för lediga tider och kundmatchning
+  i [pull request #23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23).
 
 **2026-12-20 – Frisörens schema (issue 25)**
 
