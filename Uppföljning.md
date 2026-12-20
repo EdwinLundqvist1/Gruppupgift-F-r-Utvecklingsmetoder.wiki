@@ -119,12 +119,6 @@
   betalstatusen lätt att se. För betalda bokningar visas betalsätt
   och belopp bredvid knappen Avboka. Se [pull request #22](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/22).
 
-**2026-12-17 – Dagens intäkter (issue 8)**
-
-- Vi lade till dagens intäkter på bokningssidan och återanvände datumväljaren så att salongsägaren kan se intäkter för andra dagar.
-- Vi räknar varje betalning på dagen då den registrerades och använder beloppet som sparades vid betalningen. Obetalda bokningar räknas inte med.
-- Vid manuell testning visades 0 kr före betalning, 450 kr efter betalning och 0 kr när vi bytte till ett datum utan betalningar.
-
 **2026-12-17 – Självbokning (issue 7)**
 
 - Vi lade till vyn ”Boka själv” så att kunden kan välja behandling,
@@ -143,6 +137,12 @@
   Bekräftelsen visar bokningsdetaljer utan kontaktuppgifter.
 - Vi lade till automatiska tester för lediga tider och kundmatchning
   i [pull request #23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23).
+
+**2026-12-17 – Dagens intäkter (issue 8)**
+
+- Vi lade till dagens intäkter på bokningssidan och återanvände datumväljaren så att salongsägaren kan se intäkter för andra dagar.
+- Vi räknar varje betalning på dagen då den registrerades och använder beloppet som sparades vid betalningen. Obetalda bokningar räknas inte med.
+- Vid manuell testning visades 0 kr före betalning, 450 kr efter betalning och 0 kr när vi bytte till ett datum utan betalningar.
 
 **2026-12-20 – Frisörens schema (issue 25)**
 
