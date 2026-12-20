@@ -108,12 +108,41 @@
 - Issue 3, 4 och 5 testades tillsammans på Staging och släpptes sedan
   till main i en gemensam pull request med granskning.
 
+**2026-12-17 – Dagens bokningar (issue 6)**
+
+- Vi byggde vidare på dagskalendern från issue 2. Den öppnas på dagens
+  datum och visar kund, frisör, behandling och tid i starttidsordning,
+  så att frisören snabbt ser vem som ska klippa vem. Datumväljaren
+  gör det lätt att planera andra dagar.
+- Vi använde betalningsuppgifterna från issue 5 för att visa
+  ”Betald” eller ”Obetald” direkt under varje bokningstid. Det gör
+  betalstatusen lätt att se. För betalda bokningar visas betalsätt
+  och belopp bredvid knappen Avboka.
+- Ändringen mergades till Staging i [pull request #22](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/22).
+
 **2026-12-17 – Dagens intäkter (issue 8)**
 
 - Vi lade till dagens intäkter på bokningssidan och återanvände datumväljaren så att salongsägaren kan se intäkter för andra dagar.
 - Vi räknar varje betalning på dagen då den registrerades och använder beloppet som sparades vid betalningen. Obetalda bokningar räknas inte med.
 - Vid manuell testning visades 0 kr före betalning, 450 kr efter betalning och 0 kr när vi bytte till ett datum utan betalningar.
 
+**2026-12-20 – Självbokning (issue 7)**
+
+- Vi lade till vyn ”Boka själv” så att kunden kan välja behandling,
+  frisör, datum och tid på egen hand. Pris och behandlingstid visas
+  redan när kunden väljer behandling.
+- Vi visar bara lediga framtida tider där behandlingen och fem minuters
+  buffert ryms före stängning. När kunden bokar kontrollerar vi att tiden
+  fortfarande ligger i framtiden och använder salongens överlappskontroll
+  för att förhindra dubbelbokningar.
+- Kundvyn och salongsvyn delar samma kundregister och bokningar.
+  Uppgifterna sparas i localStorage så att bokningen syns direkt i
+  dagskalendern och finns kvar efter omladdning.
+- Vi kräver att både telefonnummer och e-post matchar samma kundprofil
+  innan den återanvänds. Det minskar risken att bokningen kopplas till
+  fel kund och undviker dubbletter när uppgifterna stämmer.
+  Bekräftelsen visar bokningsdetaljer utan kontaktuppgifter.
+- Ändringen mergades till Staging i [pull request #23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23), med automatiska tester för lediga tider och kundmatchning.
 
 **2026-12-20 – Frisörens schema (issue 25)**
 
