@@ -117,8 +117,7 @@
 - Vi använde betalningsuppgifterna från issue 5 för att visa
   ”Betald” eller ”Obetald” direkt under varje bokningstid. Det gör
   betalstatusen lätt att se. För betalda bokningar visas betalsätt
-  och belopp bredvid knappen Avboka.
-- Ändringen mergades till Staging i [pull request #22](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/22).
+  och belopp bredvid knappen Avboka. Se [pull request #22](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/22).
 
 **2026-12-17 – Dagens intäkter (issue 8)**
 
