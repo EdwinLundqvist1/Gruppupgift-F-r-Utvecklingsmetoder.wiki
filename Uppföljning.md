@@ -120,7 +120,7 @@
 - Utifrån önskemålet vid avstämningen den 17 december lades ett frisörfilter till i dagskalendern. Ronny, Kim, Laila eller Alla kan väljas, och bokningarna visas för valt datum i ordning efter starttid.
 - Filtreringen ändrar bara kalenderns visning; befintliga bokningar och betalningar påverkas inte.
 - Fem nya automatiska tester lades till med Vitest. Samtliga 26 tester, lint och produktionsbygget godkändes lokalt.
-- Lösningen togs fram med AI-stöd och skickades till Staging för granskning i [pull request #26](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/26).
+- Lösningen skickades till Staging för granskning i [pull request #26](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/26).
 
 ## Avstämningen 2026-12-17
 
