@@ -126,7 +126,7 @@
 - Vi räknar varje betalning på dagen då den registrerades och använder beloppet som sparades vid betalningen. Obetalda bokningar räknas inte med.
 - Vid manuell testning visades 0 kr före betalning, 450 kr efter betalning och 0 kr när vi bytte till ett datum utan betalningar.
 
-**2026-12-20 – Självbokning (issue 7)**
+**2026-12-17 – Självbokning (issue 7)**
 
 - Vi lade till vyn ”Boka själv” så att kunden kan välja behandling,
   frisör, datum och tid på egen hand. Pris och behandlingstid visas
@@ -142,7 +142,7 @@
   innan den återanvänds. Det minskar risken att bokningen kopplas till
   fel kund och undviker dubbletter när uppgifterna stämmer.
   Bekräftelsen visar bokningsdetaljer utan kontaktuppgifter.
-- Ändringen mergades till Staging i [pull request #23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23), med automatiska tester för lediga tider och kundmatchning.
+- Ändringen mergades till Staging den 20 december i [pull request #23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23), med automatiska tester för lediga tider och kundmatchning.
 
 **2026-12-20 – Frisörens schema (issue 25)**
 
