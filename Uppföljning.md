@@ -150,3 +150,51 @@
 - Filtreringen ändrar bara kalenderns visning; befintliga bokningar och betalningar påverkas inte.
 - Fem nya automatiska tester lades till med Vitest. Samtliga 26 tester, lint och produktionsbygget godkändes lokalt.
 - Lösningen skickades till Staging för granskning i [pull request #26](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/26).
+
+## Avstämning den 17 december 2026
+
+[Avstämningen och halvtidsretron på sidan Reflektion](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/wiki/Reflektion#avstämningen-2026-12-17) beskriver vilka som deltog, hur riskerna förändrades och vilka åtgärder vi bestämde.
+
+## Avslutande retro
+
+**Datum:** 22 december 2026  
+**Med:** Armin, Edvin, Hamid och Fredrik
+
+### Åtgärderna från halvtidsretron
+
+| Vad vi bestämde den 17 december | Vad vi såg vid slutet av projektet |
+| --- | --- |
+| Alla skulle ta ett eget kort och öppna en pull request före slutdemon. | Alla fem i projektgruppen öppnade minst en pull request. När vi tilldelade kort direkt och skrev till varandra i Teams blev det tydligare vem som skulle göra vad. |
+| Vi skulle följa upp fördelningen i början av varje arbetspass. | Det fungerade vissa dagar. Andra dagar fick var och en själv ta reda på vad som behövde göras. |
+| Vi skulle granska pull requests samma dag och följa upp kön i slutet av varje arbetspass. | Vi granskade frisörfiltret i [#26](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/26) samma dag. Självbokningen i [#23](https://github.com/EdwinLundqvist1/Gruppupgift-F-r-Utvecklingsmetoder/pull/23) fick vänta tre dagar. Vi saknade en gemensam sluttid för att gå igenom kön, men båda ändringarna kom med till demon. |
+| Vi skulle prioritera frisörens schema först, sedan dagens intäkter och sist självbokningen. | Vi visste vad vi kunde välja bort om tiden blev knapp. Vi hann få med alla tre funktionerna till demon. |
+| Vi höjde WIP-gränserna från två till tre kort i *In progress* och från ett till två i *In review*. | Fler kunde arbeta med egna kort samtidigt. Vi såg också att ett kort kunde vänta på granskning i flera dagar även med den nya gränsen. |
+
+### Plus: vad fungerade bra?
+
+- Tavlan och den löpande dokumentationen i GitHub gjorde att vi kunde fortsätta där andra hade slutat, även när vi arbetade olika tider.
+- Tydliga acceptanskriterier gjorde det lätt att dela upp en user story i uppgifter och testa resultatet.
+- Alla fick bidra. När en gruppmedlem saknades vid slutdemon kunde vi fördela om presentationen och täcka upp för varandra.
+
+### Minus: vad kan bli bättre?
+
+- Det tog tid att fördela vissa kort i början. Vi kunde ha tagit kontakt med varandra tidigare i Teams.
+- Vi gjorde grundläggande kodgranskningar, men det var ibland oklart vem som skulle ta nästa granskning.
+- Vid försöket med mobbprogrammering var vi bara två. Vi lade tid på att komma igång och blev lätt sittande i väntan på kodförslag vid samma dator.
+
+### Varför blev det så?
+
+Vi kände inte varandra så väl i början och drog oss ibland för att be någon ta en uppgift. Vi hade olika scheman och några arbetade vid sidan av studierna. När en av oss både tilldelade ett kort och skickade ett meddelande i Teams visste mottagaren direkt vad nästa steg var.
+
+Vi kopplar därför problemen främst till hur vi organiserade arbetet. Kanban-tavlan visade att ett kort väntade på granskning, men vi hade ingen tydlig rutin för vem som skulle ta det eller när vi skulle följa upp det.
+
+### Hade en annan metod passat bättre?
+
+Daily Scrum hade kunnat ge oss ett regelbundet tillfälle att fånga upp hinder. Med våra olika scheman hade det varit svårt att samlas varje dag. Kanban passade oss bra under den korta projekttiden eftersom vi kunde arbeta vid olika tider och prioritera om efter återkopplingen. I ett längre projekt med gemensamma arbetstider hade vi gärna provat Scrum med gemensamma sprintmål.
+
+### Till nästa projekt
+
+- Behåll Kanban-tavlan, de tydliga acceptanskriterierna och den löpande dokumentationen.
+- Fördela de första korten vid projektstart och bestäm vem som håller ihop kundkontakt, granskningar och wiki.
+- Boka korta avstämningar i Teams på tider då alla har möjlighet att delta.
+- Utse en granskare när ett kort flyttas till *In review* och följ upp väntande pull requests vid nästa avstämning.
